@@ -1,8 +1,8 @@
-# Company Incorporation Management System
+# Company Incorporation Tool
 
 ## Overview
 
-The Company Incorporation Management System is a full-stack web application designed to manage company registration and shareholder information. The project is built using React for the frontend, Node.js with Express for backend APIs, and PostgreSQL as the database engine. Docker is used only to host the PostgreSQL database locally for development convenience. 
+The Company Incorporation Tool is a full-stack web application designed to manage company registration and shareholder information. The project is built using React for the frontend, Node.js with Express for backend APIs, and PostgreSQL as the database engine. Docker is used only to host the PostgreSQL database locally for development convenience. 
 
 ## Database Setup Using Docker PostgreSQL
 
